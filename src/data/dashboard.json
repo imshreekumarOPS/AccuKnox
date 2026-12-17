@@ -1,0 +1,125 @@
+{
+  "title": "CNAPP Dashboard",
+  "categories": [
+    {
+      "id": "cspm",
+      "tab": "CSPM",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "text": "Connected and not-connected cloud accounts across all providers.",
+          "visible": true,
+          "chart": {
+            "type": "donut",
+            "total": 2,
+            "totalLabel": "Total",
+            "segments": [
+              { "label": "Connected", "value": 2, "color": "#5b7cfa" },
+              { "label": "Not Connected", "value": 2, "color": "#dfe5fb" }
+            ]
+          }
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "text": "Posture check results for every connected cloud account.",
+          "visible": true,
+          "chart": {
+            "type": "donut",
+            "total": 9659,
+            "totalLabel": "Total",
+            "segments": [
+              { "label": "Failed", "value": 1689, "color": "#c0262d" },
+              { "label": "Warning", "value": 681, "color": "#f0c419" },
+              { "label": "Not available", "value": 36, "color": "#c9ced6" },
+              { "label": "Passed", "value": 7253, "color": "#1fa35a" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "tab": "CWPP",
+      "name": "CWPP Dashboard:",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "text": "Namespaces generating the most runtime alerts.",
+          "visible": true,
+          "chart": { "type": "empty" }
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "text": "Alerts grouped by workload.",
+          "visible": true,
+          "chart": { "type": "empty" }
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "tab": "Image",
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "text": "Vulnerabilities found in scanned registry images.",
+          "visible": true,
+          "chart": {
+            "type": "stackbar",
+            "total": 1470,
+            "totalLabel": "Total Vulnerabilities",
+            "segments": [
+              { "label": "Critical", "value": 9, "color": "#7a0d12" },
+              { "label": "High", "value": 150, "color": "#e8872b" },
+              { "label": "Medium", "value": 700, "color": "#f2c230" },
+              { "label": "Low", "value": 611, "color": "#b9bdc4" }
+            ]
+          }
+        },
+        {
+          "id": "image-security",
+          "name": "Image Security Issues",
+          "text": "Security issues detected per scanned image.",
+          "visible": true,
+          "chart": {
+            "type": "stackbar",
+            "total": 2,
+            "totalLabel": "Total Images",
+            "segments": [
+              { "label": "Critical", "value": 2, "color": "#7a0d12" },
+              { "label": "High", "value": 2, "color": "#c0262d" },
+              { "label": "Medium", "value": 1, "color": "#f2c230" },
+              { "label": "Low", "value": 1, "color": "#b9bdc4" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "tab": "Ticket",
+      "name": "Ticket Overview",
+      "widgets": [
+        {
+          "id": "open-tickets",
+          "name": "Open Tickets",
+          "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. 14 tickets are waiting for triage.",
+          "visible": true
+        },
+        {
+          "id": "ticket-sla",
+          "name": "SLA Breaches",
+          "text": "Sed do eiusmod tempor incididunt ut labore. 3 tickets are past their SLA.",
+          "visible": false
+        }
+      ]
+    }
+  ]
+}
